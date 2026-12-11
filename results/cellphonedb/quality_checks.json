@@ -1,0 +1,22 @@
+{
+  "completed_strata": 29,
+  "eligible_donors": 13,
+  "eligible_cells": 96956,
+  "all_T_receiver_rows": 484364,
+  "focus_rows": 2224,
+  "source_unchanged": true,
+  "native_p_min": 0.0,
+  "adjusted_p_min": 0.000999000999000999,
+  "q_range": [
+    0.039147968595821356,
+    1.0
+  ],
+  "versions": {
+    "cellphonedb": "5.0.1",
+    "scikit-learn": "1.4.2",
+    "umap-learn": "0.5.7",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1"
+  }
+}

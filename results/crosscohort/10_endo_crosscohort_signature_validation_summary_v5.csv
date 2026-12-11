@@ -1,0 +1,17 @@
+Dataset,Status,Signature,Genes_In_Data,Top_Group,Group_Column,Tissue_Column,Tissue,Split_Role,Enrichment_Score,P_Value,N_Perm,N_Bins
+Current_Endo,success,scanorama_selected_hub,100,fibroblast 3,celltype,sample_type_rename,Ectopic lesion,discovery,1.1549639701843262,9.999000099990002e-05,10000,20
+Current_Endo,success,harmony_selected_hub,100,fibroblast 3,celltype,sample_type_rename,Ectopic lesion,discovery,1.1619842052459717,9.999000099990002e-05,10000,20
+Current_Endo,success,scanorama_top5_multicluster,200,fibroblast 3,celltype,sample_type_rename,Ectopic lesion,discovery,0.6741885542869568,9.999000099990002e-05,10000,20
+Current_Endo,success,harmony_top5_multicluster,200,fibroblast 3,celltype,sample_type_rename,Ectopic lesion,discovery,0.6866472363471985,9.999000099990002e-05,10000,20
+GSE213216,success,scanorama_selected_hub,100,2,leiden_gse213216,,Ectopic lesion,independent_validation,0.9983296990394592,9.999000099990002e-05,10000,20
+GSE213216,success,harmony_selected_hub,100,2,leiden_gse213216,,Ectopic lesion,independent_validation,1.0255718231201172,9.999000099990002e-05,10000,20
+GSE213216,success,scanorama_top5_multicluster,200,2,leiden_gse213216,,Ectopic lesion,independent_validation,0.5643718838691711,9.999000099990002e-05,10000,20
+GSE213216,success,harmony_top5_multicluster,200,2,leiden_gse213216,,Ectopic lesion,independent_validation,0.5793127417564392,9.999000099990002e-05,10000,20
+HECA,success,scanorama_selected_hub,99,39,leiden_heca,,Normal eutopic endometrium,normal_reference,0.479718953371048,9.999000099990002e-05,10000,20
+HECA,success,harmony_selected_hub,99,39,leiden_heca,,Normal eutopic endometrium,normal_reference,0.4834018647670746,9.999000099990002e-05,10000,20
+HECA,success,scanorama_top5_multicluster,199,39,leiden_heca,,Normal eutopic endometrium,normal_reference,0.3344229757785797,9.999000099990002e-05,10000,20
+HECA,success,harmony_top5_multicluster,199,39,leiden_heca,,Normal eutopic endometrium,normal_reference,0.34543558955192566,9.999000099990002e-05,10000,20
+Wang_Normal,success,scanorama_selected_hub,100,Stromal fibroblasts,cell_type_wang,,Normal eutopic endometrium,normal_reference,0.37423744797706604,9.999000099990002e-05,10000,20
+Wang_Normal,success,harmony_selected_hub,100,Stromal fibroblasts,cell_type_wang,,Normal eutopic endometrium,normal_reference,0.3701753616333008,9.999000099990002e-05,10000,20
+Wang_Normal,success,scanorama_top5_multicluster,200,Smooth muscle cells,cell_type_wang,,Normal eutopic endometrium,normal_reference,0.2782757878303528,9.999000099990002e-05,10000,20
+Wang_Normal,success,harmony_top5_multicluster,200,Stromal fibroblasts,cell_type_wang,,Normal eutopic endometrium,normal_reference,0.265494167804718,9.999000099990002e-05,10000,20

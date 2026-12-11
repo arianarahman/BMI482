@@ -1,0 +1,27 @@
+{
+  "noninteger_entries": 0,
+  "negative_entries": 0,
+  "nonfinite_entries": 0,
+  "source": "data/processed/endo_preprocessed.h5ad",
+  "source_bytes": 14765208392,
+  "source_mtime_ns": 1778129038104660600,
+  "layer": "layers/raw",
+  "n_cells": 104248,
+  "n_genes_full": 26272,
+  "n_genes_cpdb": 1248,
+  "n_donors": 14,
+  "eligible_strata": 29,
+  "eligible_cells": 96956,
+  "normalization": "ln(1 + raw_gene_count / full_measured_library_count * 10000); zeros preserved",
+  "partition": "PID x sample_type_rename; original annotations; >=20 cells per cell type",
+  "database_url": "https://raw.githubusercontent.com/ventolab/cellphonedb-data/v5.0.0/cellphonedb.zip",
+  "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f",
+  "versions": {
+    "cellphonedb": "5.0.1",
+    "anndata": "0.11.4",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1",
+    "scanpy": "1.11.5"
+  }
+}

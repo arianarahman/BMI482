@@ -1,0 +1,17 @@
+{
+  "source": "data/processed/endo_preprocessed.h5ad",
+  "n_cells": 104248,
+  "n_genes": 26272,
+  "n_donors": 14,
+  "tissues": {
+    "Ctrl": 12696,
+    "EcO": 24694,
+    "EcP": 24093,
+    "EcPA": 14336,
+    "EuE": 28429
+  },
+  "layer": "layers/raw",
+  "noninteger_nonzeros": 0,
+  "negative_nonzeros": 0,
+  "criterion": "raw count >0; donor/cell-type group >=20 cells; tissues pooled within donor; no differential-expression inference"
+}

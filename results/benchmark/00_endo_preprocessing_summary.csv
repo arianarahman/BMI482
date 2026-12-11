@@ -1,0 +1,2 @@
+input_cells,output_cells,input_genes,output_genes,has_counts_layer,has_lognorm_layer,main_X,scaled_full_matrix_saved
+108497,104248,26636,26272,True,True,lognorm,False

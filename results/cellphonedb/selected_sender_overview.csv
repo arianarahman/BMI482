@@ -1,0 +1,17 @@
+sender,interacting_pair,sample_groups,donors,expression_eligible,nominal_support,adjusted_support
+fibroblast_1,CD274_PDCD1,29,13,0,0,0
+fibroblast_1,CXCL12_CXCR4,29,13,28,28,11
+fibroblast_1,ProstaglandinE2_byPTGES2_PTGER2,29,13,26,24,8
+fibroblast_1,ProstaglandinE2_byPTGES2_PTGER4,29,13,26,22,10
+fibroblast_1,ProstaglandinE2_byPTGES3_PTGER2,29,13,29,21,8
+fibroblast_1,ProstaglandinE2_byPTGES3_PTGER4,29,13,29,23,9
+fibroblast_1,ProstaglandinE2_byPTGES_PTGER2,29,13,9,9,3
+fibroblast_1,ProstaglandinE2_byPTGES_PTGER4,29,13,9,8,3
+myeloid_3,CD274_PDCD1,27,13,4,4,3
+myeloid_3,CXCL12_CXCR4,27,13,19,19,6
+myeloid_3,ProstaglandinE2_byPTGES2_PTGER2,27,13,27,26,6
+myeloid_3,ProstaglandinE2_byPTGES2_PTGER4,27,13,27,26,8
+myeloid_3,ProstaglandinE2_byPTGES3_PTGER2,27,13,27,20,7
+myeloid_3,ProstaglandinE2_byPTGES3_PTGER4,27,13,27,21,6
+myeloid_3,ProstaglandinE2_byPTGES_PTGER2,27,13,0,0,0
+myeloid_3,ProstaglandinE2_byPTGES_PTGER4,27,13,0,0,0

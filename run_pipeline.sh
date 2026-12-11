@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+# Core discovery pipeline, run from the repository root. Inputs: data/raw/endo_raw.h5ad
+set -euo pipefail
+python 00_endo_preprocessing.py
+python 01_endo_pca_pipeline.py
+python 02_endo_scanorama_genorefine_pipeline.py
+python 02_endo_genorefine_pipeline_harmony.py
+python 02_a_endo_export_harmony_genorefine_outputs.py
+python 02_endo_embedding_benchmark_pipeline_v2.py
+python 03_endo_resistance_selection_scanorama.py
+python 03_endo_resistance_selection_harmony_STRICT.py
+python 04_endo_celltype_pseudobulk_de_no_labels_fixed_donor_relaxed.py
+python 06_endo_multicluster_specificity_validation_top5_fixed_scanorama.py
+python 06_endo_multicluster_specificity_validation_top5_harmony.py
+python 07_endo_communication_analysis_top5_scanorama.py
+python 07_endo_communication_analysis_top5_harmony.py
+python 09_endo_neuroimmune_ecosystem_figure_fixed_no_tabulate.py
+python 10_endo_crosscohort_validation_pipeline_v5.py
+python 11_endo_external_top_cluster_annotation.py

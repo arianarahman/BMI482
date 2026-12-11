@@ -1,0 +1,8 @@
+data/
+*.h5ad
+*.h5
+*.loom
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+results/endo/

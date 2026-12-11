@@ -1,0 +1,38 @@
+# Endometriosis scRNA-seq pipeline dependencies
+# Install with: pip install -r requirements.txt
+
+# Core single-cell
+scanpy>=1.9.0
+anndata>=0.9.0
+
+# Batch integration
+harmonypy>=0.0.6
+scanorama>=1.7
+
+# GenoRefine / GenoDR
+genomap>=1.0.0
+
+# Pseudobulk DE (Script 04)
+pydeseq2>=0.4.0          # preferred; falls back to scipy Wilcoxon if unavailable
+statsmodels>=0.14.0      # BH correction fallback
+
+# Drug query (Script 05)
+requests>=2.28.0
+
+# General scientific
+numpy>=1.24.0
+pandas>=1.5.0
+scipy>=1.10.0
+scikit-learn>=1.2.0
+matplotlib>=3.6.0
+seaborn>=0.12.0
+
+# Deep learning backend (for GenoRefine)
+tensorflow>=2.10.0
+
+# Optional: faster sparse ops
+# scipy already covers this; uncomment if needed:
+# scikit-sparse
+
+# Optional: doublet detection in Script 00
+# scrublet>=0.2.3
